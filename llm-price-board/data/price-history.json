@@ -1,0 +1,87 @@
+[
+  {
+    "date": "2026-03-18",
+    "prices": {
+      "gpt4o": {
+        "inputUSD": 2.5,
+        "outputUSD": 10,
+        "blend": 4.375
+      },
+      "gpt4omini": {
+        "inputUSD": 0.15,
+        "outputUSD": 0.6,
+        "blend": 0.26249999999999996
+      },
+      "o3": {
+        "inputUSD": 2,
+        "outputUSD": 8,
+        "blend": 3.5
+      },
+      "o4mini": {
+        "inputUSD": 1.1,
+        "outputUSD": 4.4,
+        "blend": 1.9250000000000003
+      },
+      "gpt54": {
+        "inputUSD": 2,
+        "outputUSD": 8,
+        "blend": 3.5
+      },
+      "opus46": {
+        "inputUSD": 15,
+        "outputUSD": 75,
+        "blend": 30
+      },
+      "sonnet46": {
+        "inputUSD": 3,
+        "outputUSD": 15,
+        "blend": 6
+      },
+      "haiku45": {
+        "inputUSD": 0.8,
+        "outputUSD": 4,
+        "blend": 1.6
+      },
+      "gemini25p": {
+        "inputUSD": 1.25,
+        "outputUSD": 10,
+        "blend": 3.4375
+      },
+      "gemini20f": {
+        "inputUSD": 0.09999999999999999,
+        "outputUSD": 0.39999999999999997,
+        "blend": 0.175
+      },
+      "gemini25fl": {
+        "inputUSD": 0.1,
+        "outputUSD": 0.4,
+        "blend": 0.17500000000000002
+      },
+      "llama4m": {
+        "inputUSD": 0.15,
+        "outputUSD": 0.6,
+        "blend": 0.26249999999999996
+      },
+      "deepseekr1": {
+        "inputUSD": 0.7,
+        "outputUSD": 2.5,
+        "blend": 1.15
+      },
+      "deepseekv3": {
+        "inputUSD": 0.19999999999999998,
+        "outputUSD": 0.77,
+        "blend": 0.3425
+      },
+      "mistral": {
+        "inputUSD": 2,
+        "outputUSD": 6,
+        "blend": 3
+      },
+      "grok3": {
+        "inputUSD": 3,
+        "outputUSD": 15,
+        "blend": 6
+      }
+    }
+  }
+]
